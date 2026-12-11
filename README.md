@@ -34,6 +34,14 @@ Nas horas vagas, trabalho com design de eventos.
 
 <br />
 
+<p align="center"><b>🐾 Projeto no ar: <a href="https://apoiopet.com.br">ApoioPet</a></b></p>
+<p align="center">Plataforma web de adoção de animais que conecta adotantes, ONGs e clínicas veterinárias do Pará.</p>
+<p align="center">
+  <a href="https://apoiopet.com.br"><img src="https://img.shields.io/badge/APOIOPET.COM.BR-141414?style=for-the-badge&logo=googlechrome&logoColor=f2dfb7" alt="Acessar apoiopet.com.br" /></a>
+</p>
+
+<br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whoolv/whoolv/output/cobrinha-escura.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whoolv/whoolv/output/cobrinha-clara.svg" />
